@@ -1,9 +1,9 @@
-// src/components/ShoppingCartPage.jsx
+
 import { useDispatch, useSelector } from 'react-redux';
 import { Link } from 'react-router-dom';
 import { incrementQuantity, decrementQuantity, removeItem } from '../features/cart/cartSlice';
 import Header from './Header';
-import './ShoppingCartPage.css'; // Create this CSS file
+import './ShoppingCartPage.css'; 
 
 const ShoppingCartPage = () => {
   const dispatch = useDispatch();
