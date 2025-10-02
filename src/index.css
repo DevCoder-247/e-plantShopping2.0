@@ -1,0 +1,29 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Poppins:wght@400;500;600&display=swap');
+
+:root {
+  --bg-color: #F5F5F0;
+  --text-color: #31473A;
+  --accent-color: #879B7F;
+  --highlight-color: #B35D2E;
+  --card-bg: #FFFFFF;
+  --box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --transition-speed: 0.4s;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  line-height: 1.7;
+  margin: 0;
+  padding: 0;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  color: var(--text-color);
+  letter-spacing: 1px;
+}
